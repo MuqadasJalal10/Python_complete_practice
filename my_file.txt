@@ -1,0 +1,4 @@
+Welcome to Python file handling practice!
+This file contains multiple lines of text.
+You can use it to practice reading, writing, and appending text.
+Have fun learning Python!
